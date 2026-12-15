@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Losers Bracket · Fellas League</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Fraunces:opsz,wght@9..144,560;9..144,650&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="top">
+        <div>
+          <p class="kicker" id="kicker">2027 Fellas League</p>
+          <h1>Losers <em>bracket</em></h1>
+        </div>
+        <div class="top-side">
+          <a class="espn-link" id="espn-link" href="https://fantasy.espn.com/football/league/standings?leagueId=2056402237">ESPN standings</a>
+          <div class="status" id="status"></div>
+        </div>
+      </header>
+      <p class="lede">The six teams that missed the playoffs. Pubi Pluckers and Livin On A Prayer skip week 15. The higher score each week moves on.</p>
+      <section id="auth" class="auth" hidden></section>
+      <div id="champ" class="champ" hidden></div>
+      <section id="seeds" class="seeds" aria-label="Seeds"></section>
+      <div class="board-wrap">
+        <svg id="lines" aria-hidden="true"></svg>
+        <div id="board" class="board-grid">
+          <p class="loading">Loading the bracket…</p>
+        </div>
+      </div>
+      <section id="lineups" class="lineups" hidden></section>
+      <p id="live" class="sr" aria-live="polite"></p>
+      <footer class="rules">
+        <p>Each game is that week's starting lineup only. Win and you're safe. The lower score stays in. A bye skips the week. A tie keeps the worse seed in.</p>
+        <p>Scores are read from the same ESPN feed as the app. They move when ESPN moves them, including stat corrections after the game.</p>
+      </footer>
+    </div>
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
